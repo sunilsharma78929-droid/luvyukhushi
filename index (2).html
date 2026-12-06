@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Birthday Khushi 💗</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blush:#FFF4F6; --petal:#FBE4E9; --rose:#F4C3CF; --champ:#F6E8C3; --gold:#C9A24B; --gold2:#E6CD8A; --ink:#7A4E57;
+  --serif:'Cormorant Garamond',Georgia,'Times New Roman',serif; --script:'Great Vibes','Brush Script MT',cursive;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--serif);color:var(--ink);font-size:20px;line-height:1.7;overflow-x:hidden;
+  background:radial-gradient(circle at 15% 10%,var(--champ) 0,transparent 40%),radial-gradient(circle at 90% 60%,var(--petal) 0,transparent 45%),var(--blush);
+  -webkit-tap-highlight-color:transparent;cursor:default}
+body.locked{overflow:hidden;height:100vh}
+
+/* curtain */
+#curtain{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;text-align:center;transition:visibility 0s 1.95s}
+#curtain.open{pointer-events:none;visibility:hidden}
+.door{position:absolute;top:0;bottom:0;width:50.5%;background:linear-gradient(180deg,var(--blush),var(--petal));transition:transform 1.5s cubic-bezier(.77,0,.18,1) .35s}
+.door:before{content:"";position:absolute;inset:14px;border:1.5px solid var(--gold2);outline:1px solid var(--gold2);outline-offset:5px}
+.dl{left:0;border-right:3px solid var(--gold2)}
+.dr{right:0;border-left:3px solid var(--gold2)}
+#curtain.open .dl{transform:translateX(-101%)}
+#curtain.open .dr{transform:translateX(101%)}
+.invite{position:relative;width:min(84vw,400px);padding:38px 22px 30px;background:#fffaf5;border:1.5px solid var(--gold2);outline:1px solid var(--gold2);outline-offset:-9px;box-shadow:0 18px 50px rgba(201,162,75,.28);transition:transform .6s,opacity .6s}
+#curtain.open .invite{transform:scale(.85);opacity:0}
+.invite h2{font-family:var(--script);font-weight:400;font-size:56px;color:var(--gold);line-height:1.1;margin:4px 0 8px}
+.invite p{font-style:italic;margin-bottom:22px}
+.invite .hint{font-size:16px;margin:14px 0 0}
+#seal{width:96px;height:96px;padding:0;border:0;border-radius:50%;font-family:var(--script);font-size:54px;line-height:1;color:#fff;background:radial-gradient(circle at 35% 30%,#F3B6C4,#D9758F 70%);box-shadow:0 0 0 5px var(--gold2),0 8px 20px rgba(217,117,143,.5);animation:beat 1.8s ease-in-out infinite}
+@keyframes beat{50%{transform:scale(1.07)}}
+button{font-family:var(--serif);font-size:20px;color:var(--ink);background:linear-gradient(180deg,#fff,var(--champ));border:1.5px solid var(--gold);border-radius:40px;padding:10px 30px;cursor:pointer;transition:transform .2s,box-shadow .2s}
+button:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(201,162,75,.35)}
+button:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+/* hero */
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:40px 18px;position:relative;overflow:hidden}
+.hero:before{content:"7";position:absolute;font-weight:600;font-size:min(90vw,70vh);line-height:1;color:var(--gold2);opacity:.25;top:50%;left:50%;transform:translate(-50%,-52%)}
+.arch{position:relative;width:min(88vw,520px);padding:64px 24px 50px;text-align:center;border:2px solid var(--gold2);outline:1px solid var(--gold2);outline-offset:9px;border-radius:260px 260px 18px 18px;background:rgba(255,250,252,.74);box-shadow:0 20px 60px rgba(244,195,207,.5)}
+.arch .crown{font-size:40px;display:block;animation:float 3s ease-in-out infinite}
+.arch .small{font-size:18px;font-style:italic;margin-top:6px}
+.arch h1{font-weight:400;font-style:italic;font-size:clamp(30px,8vw,48px);letter-spacing:.04em;line-height:1.2;margin:8px 0 0}
+.arch .name{font-family:var(--script);font-size:clamp(76px,23vw,150px);line-height:1;padding:0 .1em .14em;
+  background:linear-gradient(100deg,var(--gold) 20%,#F2D98E 42%,#E9A9B8 58%,var(--gold) 80%);background-size:250% 100%;
+  -webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+body.opened .name{animation:bloom 1.8s cubic-bezier(.2,.8,.2,1) both,shine 6s linear 1.8s infinite}
+.tag{min-height:3.3em;font-size:clamp(20px,4.6vw,24px);font-style:italic;display:flex;align-items:center;justify-content:center;transition:opacity .8s;margin-bottom:10px}
+@keyframes bloom{from{opacity:0;transform:scale(.7);filter:blur(14px)}}
+.date{display:inline-block;padding:6px 28px;border:1.5px solid var(--gold2);border-radius:40px;background:#fff}
+#count{margin-top:16px;font-size:19px;font-style:italic;min-height:1.7em}
+.orn{display:flex;align-items:center;gap:14px;justify-content:center;margin:14px 0;color:var(--gold)}
+.orn:before,.orn:after{content:"";height:1px;width:min(18vw,100px);background:linear-gradient(90deg,transparent,var(--gold))}
+.orn:after{transform:scaleX(-1)}
+.star{position:absolute;color:var(--gold);animation:tw 3s ease-in-out infinite}
+.scroll{position:absolute;bottom:20px;font-size:15px;font-style:italic;animation:float 2.4s ease-in-out infinite}
+@keyframes tw{50%{opacity:.2;transform:scale(.6)}}
+
+/* sections */
+section{padding:70px 18px;max-width:1100px;margin:auto}
+h2.t{font-family:var(--script);font-weight:400;font-size:clamp(40px,9vw,64px);color:var(--gold);text-align:center;line-height:1.1}
+.sub{text-align:center;font-style:italic;margin:6px 0 34px}
+
+/* gallery */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:26px}
+.frame{position:relative;padding:12px;background:#fff;border:1.5px solid var(--gold2);outline:1px solid var(--gold2);outline-offset:-7px;box-shadow:0 10px 28px rgba(201,162,75,.18);
+  transform:rotate(var(--r,0deg));transition:transform .4s,box-shadow .4s;cursor:pointer;opacity:0;translate:0 24px}
+.frame.in{opacity:1;translate:0 0;transition:opacity .9s,translate .9s,transform .4s,box-shadow .4s}
+.frame:hover{transform:rotate(0) scale(1.03);box-shadow:0 16px 36px rgba(201,162,75,.3)}
+.ph{aspect-ratio:3/4;overflow:hidden;position:relative;background:linear-gradient(135deg,var(--petal),var(--champ));display:flex;align-items:center;justify-content:center;font-size:54px}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(16px) brightness(1.08);transform:scale(1.15);transition:filter 1.2s,transform 1.2s}
+.frame.open .ph img{filter:none;transform:scale(1)}
+.lock{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;background:rgba(255,244,246,.35);font-size:15px;font-style:italic;transition:opacity .6s}
+.lock b{font-size:40px;font-weight:400;animation:float 2.6s ease-in-out infinite}
+.frame.open .lock{opacity:0;pointer-events:none}
+.cap{text-align:center;font-style:italic;margin-top:8px;font-size:18px;min-height:1.6em}
+
+/* modal */
+#modal{position:fixed;inset:0;z-index:40;display:none;align-items:center;justify-content:center;background:rgba(122,78,87,.28);backdrop-filter:blur(4px);padding:18px}
+#modal.show{display:flex}
+.card{width:min(94vw,420px);background:var(--blush);border:2px solid var(--gold2);outline:1px solid var(--gold2);outline-offset:7px;border-radius:14px;padding:30px 22px;text-align:center;animation:pop .45s cubic-bezier(.2,1.4,.4,1)}
+.card h3{font-family:var(--script);font-weight:400;font-size:38px;color:var(--gold)}
+.card .q{margin:10px 0 16px;font-size:22px}
+input{width:100%;font:inherit;text-align:center;padding:10px;border:1.5px solid var(--gold2);border-radius:10px;background:#fff;color:var(--ink);margin-bottom:14px}
+.msg{min-height:1.5em;font-size:17px;font-style:italic;margin-bottom:8px}
+.shake{animation:shake .4s}
+.row{display:flex;gap:10px;justify-content:center}
+
+/* letter */
+.letter{background:rgba(255,255,255,.7);border:1.5px solid var(--gold2);outline:1px solid var(--gold2);outline-offset:-8px;padding:44px 30px;max-width:720px;margin:auto;text-align:center;box-shadow:0 12px 34px rgba(244,195,207,.35)}
+.letter p{margin:14px 0}
+.sign{font-family:var(--script);font-size:42px;color:var(--gold)}
+footer{text-align:center;padding:30px;font-style:italic;font-size:16px}
+
+/* fx */
+#petals{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}
+.pt{position:absolute;top:-40px;animation:fall linear infinite;opacity:.85}
+.kiss{position:fixed;z-index:60;pointer-events:none;font-size:34px;animation:kiss 1.3s ease-out forwards;translate:-50% -50%}
+.mini{position:fixed;z-index:60;pointer-events:none;animation:mini 1.2s ease-out forwards;translate:-50% -50%}
+#music{position:fixed;right:14px;bottom:14px;z-index:45;width:52px;height:52px;padding:0;border-radius:50%;font-size:22px;display:none}
+#music.on{display:block}
+@keyframes float{50%{transform:translateY(-8px)}}
+@keyframes shine{to{background-position:-250% 0}}
+@keyframes fall{to{transform:translateY(112vh) rotate(360deg)}}
+@keyframes kiss{0%{opacity:0;transform:scale(.3) rotate(-20deg)}20%{opacity:1;transform:scale(1.5) rotate(10deg)}100%{opacity:0;transform:translateY(-110px) scale(1) rotate(-12deg)}}
+@keyframes mini{0%{opacity:1;transform:translate(0,0)}100%{opacity:0;transform:translate(var(--x),var(--y)) scale(.5)}}
+@keyframes pop{from{opacity:0;transform:scale(.8)}}
+@keyframes shake{25%{transform:translateX(-10px)}75%{transform:translateX(10px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.frame{opacity:1;translate:0 0}#petals{display:none}}
+</style>
+</head>
+<body class="locked">
+
+<div id="petals" aria-hidden="true"></div>
+
+<div id="curtain">
+  <div class="door dl"></div><div class="door dr"></div>
+  <div class="invite">
+    <p>You are cordially invited,</p>
+    <h2 id="cName"></h2>
+    <p>to the loveliest birthday celebration, hosted by my heart</p>
+    <button id="seal" aria-label="Open the invitation"></button>
+    <p class="hint">tap the seal to open</p>
+  </div>
+</div>
+
+<main>
+  <header class="hero">
+    <span class="star" style="top:10%;left:9%">✦</span><span class="star" style="top:18%;right:10%;animation-delay:-1s">✧</span>
+    <span class="star" style="bottom:22%;left:12%;animation-delay:-2s">✧</span><span class="star" style="bottom:14%;right:14%;animation-delay:-.5s">✦</span>
+    <div class="arch">
+      <span class="crown">👑</span>
+      <div class="small">today the world got a little brighter</div>
+      <h1>Happy Birthday</h1>
+      <div class="name" id="hName"></div>
+      <div class="orn">✦ ❀ ✦</div>
+      <div class="tag" id="tag"></div>
+      <div class="date">7 December</div>
+      <div id="count"></div>
+    </div>
+    <div class="scroll">scroll down ⌄</div>
+  </header>
+
+  <section>
+    <h2 class="t">Our Memories</h2>
+    <p class="sub">Every photo is locked. Answer the question to unlock it 🔒</p>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section>
+    <div class="letter">
+      <h2 class="t">For You</h2>
+      <div class="orn">❀</div>
+      <div id="letter"></div>
+      <div class="sign" id="sign"></div>
+    </div>
+  </section>
+  <footer>Tap anywhere for a kiss 💋</footer>
+</main>
+
+<div id="modal" role="dialog" aria-modal="true" aria-labelledby="mt">
+  <div class="card" id="card">
+    <h3 id="mt">Answer to unlock 🔒</h3>
+    <div class="q" id="mq"></div>
+    <input id="mi" type="text" autocomplete="off" placeholder="Type your answer..." aria-label="Your answer">
+    <div class="msg" id="mm"></div>
+    <div class="row"><button id="mgo">Unlock</button><button id="mx">Later</button></div>
+  </div>
+</div>
+
+<button id="music" aria-label="Music on or off">🎵</button>
+<audio id="bgm" src="music.mp3" loop preload="auto"></audio>
+
+<script>
+/* ====== YAHAN APNA SAB KUCH CHANGE KARO ====== */
+const HER_NAME   = "Khushi";                 // uska naam
+const MY_NAME    = "Yours, ...";             // tumhara naam (letter ke end me aayega)
+const PASSWORD   = "khushi";                 // photo kholne ka password
+const DEFAULT_Q  = "Write your question here";  // sab photos ka common sawal
+const PHOTO_COUNT = 12;                      // photos/1.jpg, photos/2.jpg ... itni photos
+const CAPTIONS   = [];                       // optional: ["Pehli mulaqat", "Hamari date", ...]
+const QUESTIONS  = [];                       // optional: har photo ka alag sawal. Khali chhodo to DEFAULT_Q chalega
+const TAGLINES = [
+  "You make ordinary days feel like magic.",
+  "My heart found its home in your smile.",
+  "Every love story is beautiful, but ours is my favourite.",
+  "You are my today and all of my tomorrows.",
+  "Thank you for being exactly who you are."
+];
+const LETTER = [
+  "Happy Birthday, Khushi! Today is as special as you are.",
+  "Your smile is my favourite place in the world, and every moment with you is my most beautiful memory.",
+  "May every wish you make come true, may your laughter never fade, and may we always stay together.",
+  "I love you today, tomorrow and always."
+];
+/* ============================================ */
+
+const $ = id => document.getElementById(id);
+$('cName').textContent = HER_NAME;
+$('hName').textContent = HER_NAME;
+$('seal').textContent = HER_NAME.charAt(0).toUpperCase();
+$('sign').textContent = MY_NAME;
+$('letter').innerHTML = LETTER.map(t => "<p>" + t + "</p>").join("");
+
+/* store: pehle khuli photos yaad rakho */
+let done = {};
+try { done = JSON.parse(localStorage.getItem('bday_open') || '{}'); } catch (e) {}
+const save = () => { try { localStorage.setItem('bday_open', JSON.stringify(done)); } catch (e) {} };
+
+/* gallery */
+const grid = $('grid');
+for (let i = 1; i <= PHOTO_COUNT; i++) {
+  const f = document.createElement('div');
+  f.className = 'frame' + (done[i] ? ' open' : '');
+  f.style.setProperty('--r', ((i % 3) - 1) * 1.4 + 'deg');
+  f.tabIndex = 0; f.setAttribute('role', 'button'); f.setAttribute('aria-label', 'Photo ' + i);
+  f.innerHTML = '<div class="ph">💗<img src="photos/' + i + '.jpg" alt="" loading="lazy" onerror="this.remove()"><div class="lock"><b>🔒</b>tap to unlock</div></div><div class="cap">' + (CAPTIONS[i - 1] || '') + '</div>';
+  const go = () => { if (!f.classList.contains('open')) ask(i, f); };
+  f.addEventListener('click', go);
+  f.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
+  grid.appendChild(f);
+}
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .15 });
+document.querySelectorAll('.frame').forEach((f, k) => { f.style.transitionDelay = (k % 4) * 90 + 'ms'; io.observe(f); });
+
+/* unlock modal */
+let cur = null;
+function ask(i, f) {
+  cur = { i, f };
+  $('mq').textContent = QUESTIONS[i - 1] || DEFAULT_Q;
+  $('mi').value = ''; $('mm').textContent = '';
+  $('modal').classList.add('show'); setTimeout(() => $('mi').focus(), 50);
+}
+function close() { $('modal').classList.remove('show'); cur = null; }
+function tryOpen() {
+  if (!cur) return;
+  if ($('mi').value.trim().toLowerCase() === PASSWORD.toLowerCase()) {
+    cur.f.classList.add('open'); done[cur.i] = 1; save();
+    const r = cur.f.getBoundingClientRect();
+    close();
+    for (let k = 0; k < 7; k++) setTimeout(() => kiss(r.left + Math.random() * r.width, r.top + r.height / 2, '✨'), k * 70);
+  } else {
+    $('mm').textContent = 'Oops, wrong answer 🙈 try again';
+    const c = $('card'); c.classList.remove('shake'); void c.offsetWidth; c.classList.add('shake');
+  }
+}
+$('mgo').onclick = tryOpen; $('mx').onclick = close;
+$('mi').addEventListener('keydown', e => { if (e.key === 'Enter') tryOpen(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+$('modal').addEventListener('pointerdown', e => { if (e.target.id === 'modal') close(); });
+
+/* kiss animation on every click/tap */
+function kiss(x, y, ch) {
+  const k = document.createElement('div'); k.className = 'kiss'; k.textContent = ch || '💋';
+  k.style.left = x + 'px'; k.style.top = y + 'px'; document.body.appendChild(k);
+  setTimeout(() => k.remove(), 1400);
+}
+document.addEventListener('pointerdown', e => {
+  if (e.target.closest('input')) return;
+  kiss(e.clientX, e.clientY);
+  for (let n = 0; n < 5; n++) {
+    const m = document.createElement('div'); m.className = 'mini'; m.textContent = ['💗', '💖', '✨'][n % 3];
+    m.style.left = e.clientX + 'px'; m.style.top = e.clientY + 'px'; m.style.fontSize = (12 + Math.random() * 10) + 'px';
+    m.style.setProperty('--x', (Math.random() * 120 - 60) + 'px'); m.style.setProperty('--y', (-30 - Math.random() * 90) + 'px');
+    document.body.appendChild(m); setTimeout(() => m.remove(), 1300);
+  }
+});
+
+/* falling petals */
+const P = $('petals'), chars = ['🌸', '🌷', '🤍', '✨', '💗'];
+for (let n = 0; n < 16; n++) {
+  const p = document.createElement('span'); p.className = 'pt'; p.textContent = chars[n % chars.length];
+  p.style.left = Math.random() * 100 + '%'; p.style.fontSize = (14 + Math.random() * 16) + 'px';
+  p.style.animationDuration = (9 + Math.random() * 10) + 's'; p.style.animationDelay = (-Math.random() * 14) + 's';
+  P.appendChild(p);
+}
+
+/* open curtain + start music (browser ko user tap chahiye) */
+const bgm = $('bgm'), mb = $('music');
+$('seal').onclick = () => {
+  $('curtain').classList.add('open'); document.body.classList.remove('locked'); document.body.classList.add('opened');
+  bgm.volume = .6; mb.classList.add('on');
+  bgm.play().then(() => mb.textContent = '🎵').catch(() => mb.textContent = '🔇');
+  setTimeout(() => $('curtain').style.display = 'none', 2100);
+};
+mb.onclick = e => {
+  e.stopPropagation();
+  if (bgm.paused) bgm.play().then(() => mb.textContent = '🎵').catch(() => mb.textContent = '⚠️');
+  else { bgm.pause(); mb.textContent = '🔇'; }
+};
+bgm.addEventListener('error', () => { mb.classList.add('on'); mb.textContent = '⚠️'; });
+
+/* rotating sweet lines */
+const tg = $('tag'); let ti = 0; tg.textContent = TAGLINES[0];
+setInterval(() => { tg.style.opacity = 0; setTimeout(() => { ti = (ti + 1) % TAGLINES.length; tg.textContent = TAGLINES[ti]; tg.style.opacity = 1; }, 800); }, 4200);
+
+/* birthday countdown */
+function tick() {
+  const n = new Date(), d = new Date(n.getFullYear(), 11, 7) - n, c = $('count');
+  if (n.getMonth() === 11 && n.getDate() === 7) c.textContent = "It's your day, my love. Make it magical ✨";
+  else if (d > 0 && d < 2 * 864e5) c.textContent = 'Your day begins in ' + Math.floor(d / 36e5) + 'h ' + Math.floor(d % 36e5 / 6e4) + 'm ' + Math.floor(d % 6e4 / 1e3) + 's';
+  else if (d > 0) c.textContent = 'Counting down to your day';
+  else c.textContent = 'Hope your day was as beautiful as you ✨';
+}
+tick(); setInterval(tick, 1000);
+</script>
+</body>
+</html>
